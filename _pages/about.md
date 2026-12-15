@@ -12,14 +12,16 @@ Hi, I'm **Hoang-Thong Vo** (Thong Vo), a senior data professional who enjoys tur
 
 What I do
 ======
-- **Analytics engineering:** designing data models with Medallion architecture and Kimball dimensional modeling, and building incremental, tested pipelines with **Dataform** on **Google BigQuery**.
-- **Business intelligence:** owning executive and operational dashboards (Apache Superset), defining core KPIs, and working closely with marketing, operations, finance, product and supply-chain teams.
-- **Data engineering:** pipelines and lakehouse prototypes with Airflow, Spark, Databricks, MongoDB and ClickHouse on Google Cloud.
-- **Machine learning:** recommendation systems, object detection and document understanding, from research prototypes to models deployed on mobile devices.
+- **Analytics engineering:** designing scalable data models using layered data design patterns and dimensional modeling, and building incremental, tested and version-controlled transformation pipelines on cloud data warehouses.
+- **Business intelligence:** owning executive and operational dashboards, defining and standardising the KPIs leadership relies on, and partnering with business teams to turn questions into trusted metrics.
+- **Data engineering & architecture:** designing data pipelines, orchestration and lakehouse architectures that handle large data volumes reliably on the cloud.
+- **Machine learning:** recommendation systems, computer vision and document understanding, from research prototypes to models deployed in production and on mobile devices.
+- **Decision support & business impact:** translating data into actionable recommendations, such as customer and merchant segmentation, promotion and sales performance analysis, and planning support, so leadership can prioritise, allocate resources and measure the impact of their decisions.
+- **Data governance & leadership:** acting as data owner for key business domains (metric consistency, documentation, lineage) and mentoring analysts on data modeling and analytical thinking.
 
 Currently
 ======
-I work as a **Data Analyst at Pizza4Ps**, where I own key business data domains, lead the move from ad-hoc SQL to Dataform-managed pipelines, and mentor junior analysts.
+I work as a **Data Analyst at Pizza4Ps**, where I own key business data domains, lead the modernisation of our analytics pipelines, and mentor junior analysts.
 
 Background
 ======
