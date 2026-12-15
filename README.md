@@ -1,31 +1,86 @@
-A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+# Academic Personal Website
 
-I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.
+Source for my academic personal website, built with **Jekyll** on top of the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template (a fork of the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) theme). The site is meant to host my biography, publications, talks, teaching, portfolio, blog posts and CV.
 
-### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
+![Jekyll](https://img.shields.io/badge/Jekyll-static%20site-CC0000?logo=jekyll&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-hosting-222222?logo=githubpages&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-blue)
 
-# Instructions
+> **Status: work in progress.** The repository still contains the template's sample content and default settings, and GitHub Pages is not enabled yet. The checklist below lists what remains to personalise and publish.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+## Site sections
 
-See more info at https://academicpages.github.io/
+| Menu item | Source | Content |
+|-----------|--------|---------|
+| About (home page) | `_pages/about.md` | Biography |
+| Publications | `_publications/` | One Markdown file per paper |
+| Talks | `_talks/` | One Markdown file per talk (optional talk map) |
+| Teaching | `_teaching/` | Courses and teaching experience |
+| Portfolio | `_portfolio/` | Projects |
+| Blog Posts | `_posts/` | Dated posts (`YYYY-MM-DD-title.md`) |
+| CV | `_pages/cv.md` | Curriculum vitae |
 
-## To run locally (not on GitHub Pages, to serve on your own computer)
+The menu itself is defined in `_data/navigation.yml`.
 
-1. Clone the repository and made updates as detailed above
-1. Make sure you have ruby-dev, bundler, and nodejs installed: `sudo apt install ruby-dev ruby-bundler nodejs`
-1. Run `bundle clean` to clean up the directory (no need to run `--force`)
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-1. Run `bundle exec jekyll liveserve` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change.
+## Personalisation checklist
 
-# Changelog -- bugfixes and enhancements
+- [ ] `_config.yml` – set `title`, `name`, `description`, `url`, `repository` and the `author` block (avatar, bio, location, employer, Google Scholar, LinkedIn, GitHub, …)
+- [ ] `images/` – replace `profile.png` with my own photo
+- [ ] `_pages/about.md` and `_pages/cv.md` – write the biography and CV
+- [ ] Replace the sample files in `_publications/`, `_talks/`, `_teaching/`, `_portfolio/` and `_posts/`
+- [ ] `files/` – upload PDFs (papers, slides, CV); they are served at `/files/<name>.pdf`
+- [ ] `_data/navigation.yml` – remove menu items I do not use (for example the template's "Guide")
+- [ ] Publish (see below)
 
-There is one logistical issue with a ready-to-fork template theme like academic pages that makes it a little tricky to get bug fixes and updates to the core theme. If you fork this repository, customize it, then pull again, you'll probably get merge conflicts. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch. 
+Tip: the scripts and notebooks in `markdown_generator/` can generate publication and talk pages from a TSV file.
 
-To support this, all changes to the underlying code appear as a closed issue with the tag 'code change' -- get the list [here](https://github.com/academicpages/academicpages.github.io/issues?q=is%3Aclosed%20is%3Aissue%20label%3A%22code%20change%22%20). Each issue thread includes a comment linking to the single commit or a diff across multiple commits, so those with forked repositories can easily identify what they need to patch.
+## Publishing on GitHub Pages
+
+GitHub serves a site at the root address `https://<username>.github.io` only when the repository is named `<username>.github.io`. This repository belongs to the account `thongvhoang`, so:
+
+- **Project site:** enable Pages in *Settings → Pages* (deploy from branch `master`, folder `/`). The site will be available at `https://thongvhoang.github.io/hoangthongvo.github.io/`; set `url: "https://thongvhoang.github.io"` and `baseurl: "/hoangthongvo.github.io"` in `_config.yml`.
+- **Root site:** alternatively, move this content into the `thongvhoang.github.io` repository and set `url: "https://thongvhoang.github.io"` with an empty `baseurl`.
+
+## Run locally
+
+Requires Ruby (with development headers), Bundler and Node.js.
+
+```bash
+git clone https://github.com/thongvhoang/hoangthongvo.github.io.git
+cd hoangthongvo.github.io
+bundle install            # if it fails, delete Gemfile.lock and retry
+bundle exec jekyll serve -l -H localhost --config _config.yml,_config.dev.yml
+```
+
+Then open <http://localhost:4000>. The page rebuilds automatically when files change (`_config.yml` changes need a restart).
+
+## Repository structure
+
+```
+.
+├── _config.yml          # Site-wide settings
+├── _config.dev.yml      # Overrides for local development
+├── _data/               # Navigation menu, UI text, author data
+├── _pages/              # Standalone pages (about, cv, publications, talks, …)
+├── _publications/       # Publication entries
+├── _talks/              # Talk entries
+├── _teaching/           # Teaching entries
+├── _portfolio/          # Portfolio entries
+├── _posts/              # Blog posts
+├── _includes/, _layouts/, _sass/, assets/   # Theme templates and styles
+├── files/               # Downloadable files (PDFs, slides, …)
+├── images/              # Images, including the profile picture
+├── markdown_generator/  # TSV → Markdown generators for publications and talks
+└── talkmap.ipynb, talkmap.py, talkmap/      # Map of talk locations
+```
+
+## Credits
+
+- [Academic Pages](https://github.com/academicpages/academicpages.github.io) template by Stuart Geiger and contributors
+- [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) Jekyll theme, © 2016 Michael Rose
+
+Released under the [MIT License](LICENSE).
+
+## Author
+
+**Thong Vo Hoang** – [@thongvhoang](https://github.com/thongvhoang)
