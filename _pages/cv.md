@@ -11,49 +11,47 @@ redirect_from:
 
 Education
 ======
-* B.S. in GitHub, GitHub University, 2012
-* M.S. in Jekyll, GitHub University, 2014
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
+* **B.S. in Data Science**, University of Information Technology, VNU-HCM, 2018 – 2022
+  * GPA: 3.5 / 4
+  * Thesis: *An LED Detection Method Based on Deep Learning in Vehicle Optical Camera Communication* (grade 9.3 / 10)
 
 Work experience
 ======
-* Summer 2015: Research Assistant
-  * Github University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
+* **Data Analyst**, Pizza4Ps — June 2024 – Present
+  * Design and maintain analytical data models with Medallion architecture (Staging / ODS / Data Mart) and Kimball dimensional modeling.
+  * Build incremental fact and dimension tables in Dataform on BigQuery, with SCD logic, deduplication and data-quality checks.
+  * Led the migration from ad-hoc SQL to Dataform-managed pipelines, improving maintainability and delivery speed.
+  * Own executive and operational dashboards in Apache Superset and standardise core KPIs used by leadership and operations.
+  * Act as data owner for key business domains (documentation, lineage, governance) and mentor junior analysts.
 
-* Fall 2015: Research Assistant
-  * Github University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-  
+* **Business Intelligence Analyst**, Khai Hoan Holdings — Sep 2023 – May 2024
+  * Proposed a data lakehouse to consolidate data from multiple sources for operational reporting to stakeholders and the board.
+  * Built merchant profiling and segmentation reports that supported data-driven decisions across departments.
+  * Built global car-brand and sales-lead databases supporting the sales team's annual planning.
+
+* **Data Scientist**, VUI Viet Nam Trading Co., Ltd. — 2022 – 2023
+  * Built a data storage and retrieval system for merchant personalisation with Airflow, Spark, MongoDB and Google Cloud, handling 10M+ records.
+  * Designed a hybrid (collaborative filtering + content-based) recommendation system serving a user base of over 3 million.
+  * Ran a Databricks lakehouse proof of concept and built a 5M-record client dataset with ClickHouse and Superset.
+
+* **Data Scientist**, Spring Knowledge Global JSC — 2021 – 2022
+  * Developed an MVP for Vietnamese document understanding (EasyOCR + CRF for POS tagging and NER).
+  * Trained a small-object (QR code) detector with over 90% mAP and deployed it on Android with TensorFlow Lite / Edge TPU.
+
+Research experience
+======
+* **Research Assistant**, Information Systems Laboratory, UIT – VNU-HCM — Jul 2020 – Aug 2022
+  * Visible light communication, vehicle communication and sensing, and optical camera communication.
+  * Applied deep learning for object detection, image classification and regression; designed experiments and wrote papers.
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Data & analytics engineering:** SQL, Google BigQuery, Dataform, Kimball modeling, Medallion architecture
+* **BI:** Apache Superset, KPI design, stakeholder reporting
+* **Data engineering:** Airflow, Spark, Databricks, MongoDB, ClickHouse, Google Cloud
+* **Machine learning:** Python, scikit-learn, TensorFlow / Keras, TensorFlow Lite, recommendation systems, computer vision
+* **Tools:** Git, LaTeX, Jupyter
 
 Publications
 ======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+A few conference papers from my undergraduate research on deep learning for optical camera communication and vehicle perception. See my [Google Scholar profile](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en).

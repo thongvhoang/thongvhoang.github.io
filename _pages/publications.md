@@ -5,12 +5,6 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+During my undergraduate research at the Information Systems Laboratory (University of Information Technology, VNU-HCM), I co-authored a few conference papers on applying deep learning to **optical camera communication** and **image processing for autonomous vehicles**.
 
-{% include base_path %}
-
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+The full and up-to-date list is on my [Google Scholar profile](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en).
