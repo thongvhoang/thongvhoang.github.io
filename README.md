@@ -6,7 +6,7 @@ Source for my academic personal website, built with **Jekyll** on top of the [Ac
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-hosting-222222?logo=githubpages&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
-> **Status: work in progress.** The repository still contains the template's sample content and default settings, and GitHub Pages is not enabled yet. The checklist below lists what remains to personalise and publish.
+> **Live at <https://thongvhoang.github.io/hoangthongvo.github.io/>** (work in progress). The site still shows the template's sample content; the checklist below lists what remains to personalise.
 
 ## Site sections
 
@@ -24,13 +24,14 @@ The menu itself is defined in `_data/navigation.yml`.
 
 ## Personalisation checklist
 
-- [ ] `_config.yml` – set `title`, `name`, `description`, `url`, `repository` and the `author` block (avatar, bio, location, employer, Google Scholar, LinkedIn, GitHub, …)
+- [x] `_config.yml` – `url`, `baseurl` and `repository` set for GitHub Pages
+- [ ] `_config.yml` – set `title`, `name`, `description` and the `author` block (avatar, bio, location, employer, Google Scholar, LinkedIn, GitHub, …)
 - [ ] `images/` – replace `profile.png` with my own photo
 - [ ] `_pages/about.md` and `_pages/cv.md` – write the biography and CV
 - [ ] Replace the sample files in `_publications/`, `_talks/`, `_teaching/`, `_portfolio/` and `_posts/`
 - [ ] `files/` – upload PDFs (papers, slides, CV); they are served at `/files/<name>.pdf`
 - [ ] `_data/navigation.yml` – remove menu items I do not use (for example the template's "Guide")
-- [ ] Publish (see below)
+- [x] Publish on GitHub Pages (enabled from branch `master`, folder `/`)
 
 Tip: the scripts and notebooks in `markdown_generator/` can generate publication and talk pages from a TSV file.
 
@@ -38,7 +39,7 @@ Tip: the scripts and notebooks in `markdown_generator/` can generate publication
 
 GitHub serves a site at the root address `https://<username>.github.io` only when the repository is named `<username>.github.io`. This repository belongs to the account `thongvhoang`, so:
 
-- **Project site:** enable Pages in *Settings → Pages* (deploy from branch `master`, folder `/`). The site will be available at `https://thongvhoang.github.io/hoangthongvo.github.io/`; set `url: "https://thongvhoang.github.io"` and `baseurl: "/hoangthongvo.github.io"` in `_config.yml`.
+- **Project site (current setup):** Pages deploys from branch `master`, folder `/`, to `https://thongvhoang.github.io/hoangthongvo.github.io/`, with `url: https://thongvhoang.github.io` and `baseurl: "/hoangthongvo.github.io"` in `_config.yml`. Every push to `master` rebuilds the site.
 - **Root site:** alternatively, move this content into the `thongvhoang.github.io` repository and set `url: "https://thongvhoang.github.io"` with an empty `baseurl`.
 
 ## Run locally
