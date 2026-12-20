@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Hoang-Thong Vo"
 title_separator          : "-"
 name                     : &name "Hoang-Thong Vo"
-description              : &description "Senior data professional working across analytics engineering, business intelligence and machine learning."
+description              : &description "Data analyst working across analytics engineering, business intelligence and machine learning."
 url                      : https://thongvhoang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "thongvhoang/thongvhoang.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Hoang-Thong Vo"
   avatar           : "profile.png"
-  bio              : "Senior Data Analyst & Data Scientist. Analytics engineering, BI and machine learning."
+  bio              : "Data Analyst working across analytics engineering, BI and machine learning."
   location         : "Vietnam"
   employer         : "Pizza4Ps"
   pubmed           :

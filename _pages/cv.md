@@ -23,6 +23,8 @@ Work experience
   * Led the migration from ad-hoc SQL to Dataform-managed pipelines, improving maintainability and delivery speed.
   * Own executive and operational dashboards in Apache Superset and standardise core KPIs used by leadership and operations.
   * Act as data owner for key business domains (documentation, lineage, governance) and mentor junior analysts.
+  * Part of the team rolling out AI agents across the company.
+  <!-- TODO (task tracker): replace with your specific role, use case and results. -->
 
 * **Business Intelligence Analyst**, Khai Hoan Holdings — Sep 2023 – May 2024
   * Proposed a data lakehouse to consolidate data from multiple sources for operational reporting to stakeholders and the board.
