@@ -56,4 +56,4 @@ Skills
 
 Publications
 ======
-A few conference papers from my undergraduate research on deep learning for optical camera communication and vehicle perception. See my [Google Scholar profile](https://scholar.google.com/citations?user=iIYRmHsAAAAJ&hl=en).
+Four peer-reviewed papers (IEEE and Springer, 2021 – 2022) from my undergraduate research on deep learning for vehicle communication, autonomous vehicles and traffic forecasting, including one as first author. Full list on the [Publications](/publications/) page.
