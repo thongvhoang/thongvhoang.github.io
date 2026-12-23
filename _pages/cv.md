@@ -18,7 +18,7 @@ Education
 Work experience
 ======
 * **Data Analyst**, Pizza4Ps — June 2024 – Present
-  * Design and maintain analytical data models with Medallion architecture (Staging / ODS / Data Mart) and Kimball dimensional modeling.
+  * Design and maintain analytical data models with a layered data warehouse architecture (Medallion: Staging / ODS / Data Mart) and dimensional modeling (Kimball).
   * Build incremental fact and dimension tables in Dataform on BigQuery, with SCD logic, deduplication and data-quality checks.
   * Led the migration from ad-hoc SQL to Dataform-managed pipelines, improving maintainability and delivery speed.
   * Own executive and operational dashboards in Apache Superset and standardise core KPIs used by leadership and operations.
@@ -32,13 +32,12 @@ Work experience
   * Built global car-brand and sales-lead databases supporting the sales team's annual planning.
 
 * **Data Scientist**, VUI Viet Nam Trading Co., Ltd. — 2022 – 2023
-  * Built a data storage and retrieval system for merchant personalisation with Airflow, Spark, MongoDB and Google Cloud, handling 10M+ records.
-  * Designed a hybrid (collaborative filtering + content-based) recommendation system serving a user base of over 3 million.
-  * Ran a Databricks lakehouse proof of concept and built a 5M-record client dataset with ClickHouse and Superset.
+  * Built a data storage and retrieval system for merchant personalisation with Airflow, Spark, MongoDB and Google Cloud.
+  * Ran a Databricks lakehouse proof of concept and built a client dataset with ClickHouse and Superset.
 
 * **Data Scientist**, Spring Knowledge Global JSC — 2021 – 2022
   * Developed an MVP for Vietnamese document understanding (EasyOCR + CRF for POS tagging and NER).
-  * Trained a small-object (QR code) detector with over 90% mAP and deployed it on Android with TensorFlow Lite / Edge TPU.
+  * Trained a small-object (QR code) detector and deployed it on Android with TensorFlow Lite / Edge TPU.
 
 Research experience
 ======
@@ -48,10 +47,10 @@ Research experience
 
 Skills
 ======
-* **Data & analytics engineering:** SQL, Google BigQuery, Dataform, Kimball modeling, Medallion architecture
+* **Data & analytics engineering:** SQL, Google BigQuery, Dataform, data warehouse architecture & modeling (Medallion, Kimball)
 * **BI:** Apache Superset, KPI design, stakeholder reporting
 * **Data engineering:** Airflow, Spark, Databricks, MongoDB, ClickHouse, Google Cloud
-* **Machine learning:** Python, scikit-learn, TensorFlow / Keras, TensorFlow Lite, recommendation systems, computer vision
+* **Machine learning:** Python, scikit-learn, TensorFlow / Keras, TensorFlow Lite, computer vision, OCR / NER
 * **Tools:** Git, LaTeX, Jupyter
 
 Publications
