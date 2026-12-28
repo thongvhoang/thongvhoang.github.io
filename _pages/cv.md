@@ -46,11 +46,11 @@ Research experience
 
 Skills
 ======
-* **Data & BI:** SQL, BigQuery, Dataform, data modeling (Medallion, Kimball), Apache Superset, KPI design, Git
-* **AI & LLM:** AI data agents (conversational analytics, semantic layer), LLM text classification & sentiment analysis, prompt design, LLM evaluation
-* **Machine learning:** Python, scikit-learn, TensorFlow, computer vision, OCR / NER
-* **Data engineering:** Airflow, Spark, Databricks, ClickHouse, MongoDB, Google Cloud
-* **Soft skills:** stakeholder management, translating business questions into data solutions, mentoring, presenting to leadership, clear documentation
+* **Data & BI:** SQL, BigQuery, Dataform, Data Modeling (Medallion, Kimball), Apache Superset, KPI Design, Git
+* **AI & LLM:** AI Data Agents (Conversational Analytics, Semantic Layer), LLM Text Classification, Sentiment Analysis, Prompt Design, LLM Evaluation
+* **Machine Learning:** Python, scikit-learn, TensorFlow, Computer Vision, OCR, NER
+* **Data Engineering:** Apache Airflow, Apache Spark, Databricks, ClickHouse, MongoDB, Google Cloud
+* **Soft Skills:** Stakeholder Management, Business Problem Solving, Mentoring, Presentation, Documentation
 
 Publications
 ======
