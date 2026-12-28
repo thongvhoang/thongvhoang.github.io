@@ -15,7 +15,7 @@ Today that mostly means analytics engineering and BI, and more recently building
 What I do
 ======
 - **Analytics engineering & BI:** data warehouse architecture & modeling (Medallion layers, Kimball dimensional models), built as incremental, tested and version-controlled pipelines on BigQuery with Dataform. Executive and operational dashboards on top, with one agreed definition per KPI.
-- **AI on top of data:** data agents that answer business questions in natural language, and LLM / NLP pipelines that turn customer feedback into structured data.
+- **AI on top of data:** data agents that answer business questions in plain language, and turning customer feedback into usable insight.
 - **Data engineering:** pipelines and lakehouse work with Airflow, Spark, Databricks and ClickHouse, including a merchant personalisation system.
 - **Machine learning:** turning images and documents into usable data. On-phone QR code detection (small-object detection, TensorFlow Lite / Edge TPU) and an MVP extracting key fields from Vietnamese documents (EasyOCR, CRF-based NER).
 
@@ -25,8 +25,8 @@ I'm a **Data Analyst at Pizza4Ps**. I own key business data domains (documentati
 
 Selected work
 ======
-- **AI data agents, Pizza4Ps (2026).** Business users can ask about sales and customer feedback in plain language instead of waiting for a report. Built with my team on BigQuery Conversational Analytics, from data models and MVP to user testing, store-level access control and a first roll-out to operations.
-- **Customer feedback intelligence, Pizza4Ps (2026, ongoing).** A pipeline that reads multilingual guest comments and labels sentiment, topic, severity and owning department, combining Hugging Face models with a self-hosted LLM. A new version with human-reviewed evaluation is in progress.
+- **AI data agents, Pizza4Ps (2026).** Helping business teams get answers from company data by asking in plain language, instead of waiting for a report. Built with my team and now being rolled out.
+- **Customer feedback intelligence, Pizza4Ps (2026, ongoing).** Turning guest comments into clear insight, so each team can see what matters to guests and act on it.
 - **Analytics pipeline modernisation, Pizza4Ps.** Reporting now runs on tested, version-controlled models instead of ad-hoc SQL, after moving it to Dataform on BigQuery with a layered data warehouse architecture and dimensional modeling (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions), SCD logic and data-quality checks.
 - **KPI standardisation & dashboards, Pizza4Ps.** Leadership and operations work from one agreed definition per KPI, delivered through executive and operational dashboards in Apache Superset.
 - **On-device QR code detection, Spring Knowledge.** Small QR codes detected directly on the phone, using a small-object detector deployed on Android via TensorFlow Lite / Edge TPU.
