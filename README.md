@@ -18,7 +18,7 @@ The menu is defined in `_data/navigation.yml`; site-wide settings and the sideba
 
 ## To do
 
-- [ ] Replace the generic `images/profile.png` with my own photo
+- [x] Replace the generic `images/profile.png` with my own photo
 - [ ] Optionally add blog posts (`_posts/YYYY-MM-DD-title.md`) and re-add "Blog Posts" to the menu
 
 ## Publishing
