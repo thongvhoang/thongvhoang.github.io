@@ -17,11 +17,11 @@ Education
 
 Work experience
 ======
-* **Data Analyst**, Pizza4Ps — June 2024 – Present
+* **Data Analyst**, Pizza4Ps — Jun 2024 – Present
   * Cover multiple roles in the data team, taking data all the way from raw sources to business decisions; completed nearly 400 data requests and projects, serving teams across the business (Operations, Delivery, Marketing, Finance, Product, Supply Chain, FMCG).
   * **Build the foundation:** Led the migration from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and design the layered data models (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions, SCD, incremental builds) that reporting builds on.
   * **Keep it trusted:** On that foundation, act as data owner for key business domains, responsible for data quality (validation, deduplication, source-to-dashboard reconciliation), metric consistency, documentation, and lineage.
-  * **Turn it into decisions:** Use this trusted data to standardise core KPIs and own the executive and operational dashboards (Apache Superset: sales, delivery, kitchen, loyalty, guest feedback) that leadership and operations rely on.
+  * **Turn it into decisions:** Use this trusted data to standardize core KPIs and own the executive and operational dashboards (Apache Superset: sales, delivery, kitchen, loyalty, guest feedback) that leadership and operations rely on.
   * **Extend it with AI (2026):** Go beyond dashboards by building AI data agents with the team (sales, guest feedback, loyalty), so business users can query the same data in plain language, and developing a customer feedback solution (sentiment, topic, severity) that adds the guest's voice to the numbers.
   * **Connect it to people:** Throughout, work directly with senior stakeholders from these teams to turn their questions into data solutions, and mentor junior analysts (SQL best practices, data modeling, analytical thinking) to work to the same standards.
 
@@ -31,7 +31,7 @@ Work experience
   * Built global car-brand and sales-lead databases supporting the sales team's annual planning.
 
 * **Data Scientist**, VUI Viet Nam Trading Co., Ltd. — 2022 – 2023
-  * Built a data storage and retrieval system for merchant personalisation with Airflow, Spark, MongoDB and Google Cloud.
+  * Built a data storage and retrieval system for merchant personalization with Airflow, Spark, MongoDB and Google Cloud.
   * Ran a Databricks lakehouse proof of concept and built a client dataset with ClickHouse and Superset.
 
 * **Data Scientist**, Spring Knowledge Global JSC — 2021 – 2022
@@ -47,10 +47,10 @@ Research experience
 Skills
 ======
 * **Data & BI:** SQL, BigQuery, Dataform, Data Modeling (Medallion, Kimball), Apache Superset, KPI Design, Git
-* **AI & LLM:** AI Data Agents (Conversational Analytics, Semantic Layer), LLM Text Classification, Sentiment Analysis, Prompt Design, LLM Evaluation
-* **Machine Learning:** Python, scikit-learn, TensorFlow, Computer Vision, OCR, NER
-* **Data Engineering:** Apache Airflow, Apache Spark, Databricks, ClickHouse, MongoDB, Google Cloud
-* **Soft Skills:** Stakeholder Management, Business Problem Solving, Mentoring, Presentation, Documentation
+* **AI & LLM:** AI Data Agents (Conversational Analytics, Semantic Layer), LLM Text Classification, Sentiment Analysis, Prompt Engineering, LLM Evaluation
+* **Machine Learning:** Python, scikit-learn, TensorFlow, Computer Vision, Natural Language Processing (NLP), Optical Character Recognition (OCR)
+* **Data Engineering:** Apache Airflow, Apache Spark, Databricks, ClickHouse, MongoDB, Google Cloud Platform (GCP)
+* **Soft Skills:** Stakeholder Management, Cross-functional Collaboration, Problem Solving, Mentoring, Presentation Skills, Technical Documentation
 
 Publications
 ======
