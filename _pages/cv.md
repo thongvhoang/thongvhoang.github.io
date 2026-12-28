@@ -18,14 +18,12 @@ Education
 Work experience
 ======
 * **Data Analyst**, Pizza4Ps — June 2024 – Present
-  * Design and maintain analytical data models with a layered data warehouse architecture (Medallion: Staging / ODS / Data Mart) and dimensional modeling (Kimball).
-  * Build incremental fact and dimension tables in Dataform on BigQuery, with SCD logic, deduplication and data-quality checks.
-  * Led the migration from ad-hoc SQL to Dataform-managed pipelines, improving maintainability and delivery speed.
-  * Own executive and operational dashboards in Apache Superset (operations, delivery, kitchen, loyalty) and standardise core KPIs used by leadership and operations.
-  * Act as data owner for key business domains (documentation, lineage, governance) and mentor junior analysts.
-  * Build AI data agents with the team, so business users can get answers from company data in plain language (2026).
-  * Develop a customer feedback solution that turns guest comments into insight each team can act on (2026, ongoing).
-  * Earlier analyses include customer segmentation (RFM, K-means), cohort retention and market basket analysis.
+  * Cover multiple roles in the data team, taking data all the way from raw sources to business decisions; completed nearly 400 data requests and projects, serving teams across the business (Operations, Delivery, Marketing, Finance, Product, Supply Chain, FMCG).
+  * **Build the foundation:** Led the migration from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and design the layered data models (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions, SCD, incremental builds) that reporting builds on.
+  * **Keep it trusted:** On that foundation, act as data owner for key business domains, responsible for data quality (validation, deduplication, source-to-dashboard reconciliation), metric consistency, documentation, and lineage.
+  * **Turn it into decisions:** Use this trusted data to standardise core KPIs and own the executive and operational dashboards (Apache Superset: sales, delivery, kitchen, loyalty, guest feedback) that leadership and operations rely on.
+  * **Extend it with AI (2026):** Go beyond dashboards by building AI data agents with the team (sales, guest feedback, loyalty), so business users can query the same data in plain language, and developing a customer feedback solution (sentiment, topic, severity) that adds the guest's voice to the numbers.
+  * **Connect it to people:** Throughout, work directly with senior stakeholders from these teams to turn their questions into data solutions, and mentor junior analysts (SQL best practices, data modeling, analytical thinking) to work to the same standards.
 
 * **Business Intelligence Analyst**, Khai Hoan Holdings — Sep 2023 – May 2024
   * Proposed a data lakehouse to consolidate data from multiple sources for operational reporting to stakeholders and the board.
