@@ -50,6 +50,7 @@ Skills
 * **AI & LLM:** AI data agents (conversational analytics, semantic layer), LLM text classification & sentiment analysis, prompt design, LLM evaluation
 * **Machine learning:** Python, scikit-learn, TensorFlow, computer vision, OCR / NER
 * **Data engineering:** Airflow, Spark, Databricks, ClickHouse, MongoDB, Google Cloud
+* **Soft skills:** stakeholder management, translating business questions into data solutions, mentoring, presenting to leadership, clear documentation
 
 Publications
 ======
