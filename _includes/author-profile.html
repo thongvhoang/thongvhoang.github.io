@@ -31,6 +31,7 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
+      <li><a href="{{ base_path }}/#contact" class="js-mail"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
@@ -121,3 +122,6 @@
     </ul>
   </div>
 </div>
+
+{% comment %} Builds the email links in the browser, so the address is not in the page source for spam bots. {% endcomment %}
+<script>document.addEventListener("DOMContentLoaded", function () { var a = ["vhthongvn", "gmail.com"].join(String.fromCharCode(64)); document.querySelectorAll(".js-mail").forEach(function (el) { el.href = "mailto:" + a; if (el.classList.contains("js-mail-text")) { el.textContent = a; } }); });</script>

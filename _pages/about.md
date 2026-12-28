@@ -42,4 +42,11 @@ Open-source bug reports
 More
 ======
 - [CV](/cv/) for my education and experience
-- [GitHub](https://github.com/thongvhoang) and [LinkedIn](https://www.linkedin.com/in/thongvhoang2161) to connect
+- [GitHub](https://github.com/thongvhoang) for my code
+
+Contact
+======
+For work, collaboration or a question about anything here, email is the best way to reach me:
+
+- **Email:** <a href="#contact" class="js-mail js-mail-text">vhthongvn [at] gmail [dot] com</a>
+- **LinkedIn:** [thongvhoang2161](https://www.linkedin.com/in/thongvhoang2161)
