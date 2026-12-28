@@ -43,5 +43,4 @@ Open-source bug reports
 More
 ======
 - [CV](/cv/) for my education and experience
-- [Portfolio](/portfolio/) for research and earlier projects
 - [GitHub](https://github.com/thongvhoang) and [LinkedIn](https://www.linkedin.com/in/thongvhoang2161) to connect

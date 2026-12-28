@@ -12,7 +12,6 @@ Source of my personal website, **<https://thongvhoang.github.io>**, built with *
 |-----------|--------|---------|
 | About (home page) | `_pages/about.md` | Biography and what I work on |
 | Publications | `_pages/publications.md` | Short overview, links to Google Scholar |
-| Portfolio | `_portfolio/` | One Markdown file per project |
 | CV | `_pages/cv.md` | Education, experience, research, skills |
 
 The menu is defined in `_data/navigation.yml`; site-wide settings and the sidebar profile are in `_config.yml`.
@@ -46,8 +45,7 @@ Then open <http://localhost:4000>. The page rebuilds automatically when files ch
 ├── _config.yml          # Site-wide settings
 ├── _config.dev.yml      # Overrides for local development
 ├── _data/               # Navigation menu, UI text, author data
-├── _pages/              # Standalone pages (about, cv, publications, portfolio, …)
-├── _portfolio/          # Portfolio entries
+├── _pages/              # Standalone pages (about, cv, publications, …)
 ├── _includes/, _layouts/, _sass/, assets/   # Theme templates and styles
 ├── images/              # Images, including the profile picture
 ├── markdown_generator/  # TSV → Markdown generators for publications and talks
