@@ -21,10 +21,11 @@ Work experience
   * Design and maintain analytical data models with a layered data warehouse architecture (Medallion: Staging / ODS / Data Mart) and dimensional modeling (Kimball).
   * Build incremental fact and dimension tables in Dataform on BigQuery, with SCD logic, deduplication and data-quality checks.
   * Led the migration from ad-hoc SQL to Dataform-managed pipelines, improving maintainability and delivery speed.
-  * Own executive and operational dashboards in Apache Superset and standardise core KPIs used by leadership and operations.
+  * Own executive and operational dashboards in Apache Superset (operations, delivery, kitchen, loyalty) and standardise core KPIs used by leadership and operations.
   * Act as data owner for key business domains (documentation, lineage, governance) and mentor junior analysts.
-  * Part of the team rolling out AI agents across the company.
-  <!-- TODO (task tracker): replace with your specific role, use case and results. -->
+  * Build AI data agents with the team on BigQuery Conversational Analytics, letting business users query sales and customer feedback in natural language; covered data models, MVP, user testing, store-level access control and the first roll-out to operations (2026).
+  * Develop a customer feedback pipeline that classifies multilingual comments by sentiment, topic, severity and owning department, using Hugging Face models and a self-hosted LLM (2026, ongoing).
+  * Earlier analyses include customer segmentation (RFM, K-means), cohort retention and market basket analysis.
 
 * **Business Intelligence Analyst**, Khai Hoan Holdings — Sep 2023 – May 2024
   * Proposed a data lakehouse to consolidate data from multiple sources for operational reporting to stakeholders and the board.
@@ -51,6 +52,7 @@ Skills
 * **BI:** Apache Superset, KPI design, stakeholder reporting
 * **Data engineering:** Airflow, Spark, Databricks, MongoDB, ClickHouse, Google Cloud
 * **Machine learning:** Python, scikit-learn, TensorFlow / Keras, TensorFlow Lite, computer vision, OCR / NER
+* **AI & LLM:** BigQuery Conversational Analytics, Hugging Face, self-hosted LLMs (Qwen, vLLM), sentiment analysis
 * **Tools:** Git, LaTeX, Jupyter
 
 Publications
