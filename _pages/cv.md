@@ -53,6 +53,7 @@ Open-source contributions
 Skills
 ======
 * **Data & BI:** SQL, BigQuery, Dataform, Data Modeling (Medallion, Kimball), Apache Superset, KPI Design, Git
+* **Business:** Requirements Gathering, KPI Standardization, Executive Reporting, Sales & Delivery Analytics, Customer Journey Analysis, Customer & Merchant Segmentation, Loyalty & Guest Feedback Analysis, Sales Strategy Support, Data Governance, Business Model Analysis
 * **AI & LLM:** AI Data Agents (Conversational Analytics, Semantic Layer), LLM Text Classification, Sentiment Analysis, Prompt Engineering, LLM Evaluation
 * **Machine Learning:** Python, scikit-learn, TensorFlow, Computer Vision, Natural Language Processing (NLP), Optical Character Recognition (OCR)
 * **Data Engineering:** Apache Airflow, Apache Spark, Databricks, ClickHouse, MongoDB, Google Cloud Platform (GCP)
