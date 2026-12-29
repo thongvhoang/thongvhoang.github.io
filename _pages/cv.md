@@ -44,6 +44,12 @@ Research experience
   * Visible light communication, vehicle communication and sensing, and optical camera communication.
   * Applied deep learning for object detection, image classification and regression; designed experiments and wrote papers.
 
+Open-source contributions
+======
+* **[SQLFluff](https://github.com/sqlfluff/sqlfluff):** Added parsing for BigQuery's `LIKE ANY`, `LIKE SOME` and `LIKE ALL` ([merged](https://github.com/sqlfluff/sqlfluff/pull/9695), 2026).
+* **[BigQuery Agent Analytics SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK) (Google Cloud):** Added 10 golden questions for conversational analytics, with SQL and tests ([merged](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1102), 2026).
+* **[Dataform](https://github.com/dataform-co/dataform):** Reported duplicate errors for ambiguous `ref()` names and proposed a fix ([in review](https://github.com/dataform-co/dataform/pull/2667), 2026).
+
 Skills
 ======
 * **Data & BI:** SQL, BigQuery, Dataform, Data Modeling (Medallion, Kimball), Apache Superset, KPI Design, Git
