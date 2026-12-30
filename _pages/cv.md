@@ -19,13 +19,13 @@ Work experience
 ======
 * **Data Analyst**, Pizza4Ps — Jun 2024 – Present
   * Cover multiple roles in the data team, taking data all the way from raw sources to business decisions; completed nearly 400 data requests and projects, serving teams across the business (Operations, Delivery, Marketing, Finance, Product, Supply Chain, FMCG).
-  * **Build the foundation:** Led the migration from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and design the layered data models (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions, SCD, incremental builds) that reporting builds on.
+  * **Build the foundation:** Worked with the team to migrate from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and design the layered data models (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions, SCD, incremental builds) that reporting builds on.
   * **Keep it trusted:** On that foundation, act as data owner for key business domains, responsible for data quality (validation, deduplication, source-to-dashboard reconciliation), metric consistency, documentation, and lineage.
   * **Turn it into decisions:** Use this trusted data to standardize core KPIs and own the executive and operational dashboards (Apache Superset: sales, delivery, kitchen, loyalty, guest feedback) that leadership and operations rely on.
   * **Extend it with AI (2026):** Go beyond dashboards by building AI data agents with the team (sales, guest feedback, loyalty), so business users can query the same data in plain language, and developing a customer feedback solution (sentiment, topic, severity) that adds the guest's voice to the numbers.
   * **Connect it to people:** Throughout, work directly with senior stakeholders from these teams to turn their questions into data solutions, and mentor junior analysts (SQL best practices, data modeling, analytical thinking) to work to the same standards.
 
-* **Business Intelligence Analyst**, Khai Hoan Holdings — Sep 2023 – May 2024
+* **Business Intelligence Analyst**, Liberty Technology (subsidiary of Khai Hoan Holdings) — Sep 2023 – May 2024
   * Proposed a data lakehouse to consolidate data from multiple sources for operational reporting to stakeholders and the board.
   * Built merchant profiling and segmentation reports that supported data-driven decisions across departments.
   * Built global car-brand and sales-lead databases supporting the sales team's annual planning.
@@ -47,7 +47,7 @@ Research experience
 Open-source contributions
 ======
 * **[SQLFluff](https://github.com/sqlfluff/sqlfluff):** Added parsing for BigQuery's `LIKE ANY`, `LIKE SOME` and `LIKE ALL` ([merged](https://github.com/sqlfluff/sqlfluff/pull/9695), 2026).
-* **[BigQuery Agent Analytics SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK) (Google Cloud):** Added 10 golden questions for conversational analytics, with SQL and tests ([merged](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1102), 2026).
+* **[BigQuery Agent Analytics SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK) (Google Cloud):** Added 10 golden questions for conversational analytics, with SQL and tests, then improved their docs and price checks ([merged PRs](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pulls?q=is%3Apr+is%3Amerged+author%3Athongvhoang), 2026).
 * **[Dataform](https://github.com/dataform-co/dataform):** Reported duplicate errors for ambiguous `ref()` names and proposed a fix ([in review](https://github.com/dataform-co/dataform/pull/2667), 2026).
 
 Skills

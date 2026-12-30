@@ -21,7 +21,7 @@ What I do
 
 Currently
 ======
-I'm a **Data Analyst at Pizza4Ps**. I own key business data domains (documentation, lineage, metric consistency), led our move from ad-hoc SQL to Dataform-managed pipelines, and mentor junior analysts. I also build the data agents my team is rolling out to business users, starting with operations.
+I'm a **Data Analyst at Pizza4Ps**. I own key business data domains (documentation, lineage, metric consistency) and mentor junior analysts. I also worked with my team to move our reporting from ad-hoc SQL to Dataform-managed pipelines. Together, we are now building AI data agents and rolling them out to business users, starting with operations.
 
 Selected work
 ======
@@ -38,7 +38,7 @@ I hold a **B.S. in Data Science** from the University of Information Technology,
 Contributing to
 ======
 - [**sqlfluff/sqlfluff**](https://github.com/sqlfluff/sqlfluff) ![GitHub stars](https://img.shields.io/github/stars/sqlfluff/sqlfluff?style=flat&label=stars&color=f5c518): SQL linter and auto-formatter. Added parsing for BigQuery's `LIKE ANY`, `LIKE SOME` and `LIKE ALL`, fixing false lint violations and a parse error ([#9695](https://github.com/sqlfluff/sqlfluff/pull/9695)).
-- [**GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK**](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK) ![GitHub stars](https://img.shields.io/github/stars/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK?style=flat&label=stars&color=f5c518): Python SDK for analyzing AI agent traces in BigQuery. Added 10 golden questions for conversational analytics, with SQL, expected results and offline tests ([#1102](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pull/1102)).
+- [**GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK**](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK) ![GitHub stars](https://img.shields.io/github/stars/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK?style=flat&label=stars&color=f5c518): Python SDK for analyzing AI agent traces in BigQuery. Added 10 golden questions for conversational analytics, with SQL, expected results and offline tests, then improved their docs and price checks ([merged PRs](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/pulls?q=is%3Apr+is%3Amerged+author%3Athongvhoang)).
 - [**dataform-co/dataform**](https://github.com/dataform-co/dataform) ![GitHub stars](https://img.shields.io/github/stars/dataform-co/dataform?style=flat&label=stars&color=f5c518): Framework for managing SQL pipelines in BigQuery. Reported duplicate errors for ambiguous `ref()` names ([#2665](https://github.com/dataform-co/dataform/issues/2665)) and proposed a fix, now in review ([#2667](https://github.com/dataform-co/dataform/pull/2667)).
 - [**open-mmlab/mmocr**](https://github.com/open-mmlab/mmocr) ![GitHub stars](https://img.shields.io/github/stars/open-mmlab/mmocr?style=flat&label=stars&color=f5c518): Text detection and recognition toolbox. Reported an IndexError when training FCENet on a custom dataset ([#614](https://github.com/open-mmlab/mmocr/issues/614)), fixed by the maintainers in [#660](https://github.com/open-mmlab/mmocr/pull/660).
 
