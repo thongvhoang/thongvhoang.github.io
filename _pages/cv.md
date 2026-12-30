@@ -19,7 +19,7 @@ Work experience
 ======
 * **Data Analyst**, Pizza4Ps — Jun 2024 – Present
   * Cover multiple roles in the data team, taking data all the way from raw sources to business decisions; completed nearly 400 data requests and projects, serving teams across the business (Operations, Delivery, Marketing, Finance, Product, Supply Chain, FMCG).
-  * **Build the foundation:** Worked with the team to migrate from ad-hoc SQL to Dataform-managed pipelines on BigQuery, and design the layered data models (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions, SCD, incremental builds) that reporting builds on.
+  * **Build the foundation:** Worked with the team to migrate existing SQL pipelines to Dataform on BigQuery, built most of the new pipelines, and design the layered data models (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions, SCD, incremental builds) that reporting builds on.
   * **Keep it trusted:** On that foundation, act as data owner for key business domains, responsible for data quality (validation, deduplication, source-to-dashboard reconciliation), metric consistency, documentation, and lineage.
   * **Turn it into decisions:** Use this trusted data to standardize core KPIs and own the executive and operational dashboards (Apache Superset: sales, delivery, kitchen, loyalty, guest feedback) that leadership and operations rely on.
   * **Extend it with AI (2026):** Go beyond dashboards by building AI data agents with the team (sales, guest feedback, loyalty), so business users can query the same data in plain language, and developing a customer feedback solution (sentiment, topic, severity) that adds the guest's voice to the numbers.

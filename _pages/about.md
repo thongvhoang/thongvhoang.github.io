@@ -21,13 +21,13 @@ What I do
 
 Currently
 ======
-I'm a **Data Analyst at Pizza4Ps**. I own key business data domains (documentation, lineage, metric consistency) and mentor junior analysts. I also worked with my team to move our reporting from ad-hoc SQL to Dataform-managed pipelines. Together, we are now building AI data agents and rolling them out to business users, starting with operations.
+I'm a **Data Analyst at Pizza4Ps**. I own key business data domains (documentation, lineage, metric consistency) and mentor junior analysts. I also worked with my team to migrate our existing SQL pipelines to Dataform on BigQuery, and built most of the new ones. Together, we are now building AI data agents and rolling them out to business users, starting with operations.
 
 Selected work
 ======
 - **AI data agents, Pizza4Ps (2026).** Helping business teams get answers from company data by asking in plain language, instead of waiting for a report. Built with my team and now being rolled out.
 - **Customer feedback intelligence, Pizza4Ps (2026, ongoing).** Turning guest comments into clear insight, so each team can see what matters to guests and act on it.
-- **Analytics pipeline modernization, Pizza4Ps.** Reporting now runs on tested, version-controlled models instead of ad-hoc SQL, after moving it to Dataform on BigQuery with a layered data warehouse architecture and dimensional modeling (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions), SCD logic and data-quality checks.
+- **Analytics pipeline modernization, Pizza4Ps.** Reporting now runs on tested, version-controlled models. The team migrated the existing SQL pipelines to Dataform on BigQuery, and I built most of the new ones, using a layered data warehouse architecture and dimensional modeling (Medallion: Staging / ODS / Data Mart; Kimball facts and dimensions), SCD logic and data-quality checks.
 - **KPI standardization & dashboards, Pizza4Ps.** Leadership and operations work from one agreed definition per KPI, delivered through executive and operational dashboards in Apache Superset.
 - **On-device QR code detection, Spring Knowledge.** Small QR codes detected directly on the phone, using a small-object detector deployed on Android via TensorFlow Lite / Edge TPU.
 
