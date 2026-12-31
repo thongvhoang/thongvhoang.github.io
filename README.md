@@ -12,7 +12,7 @@ Source of my personal website, **<https://thongvhoang.github.io>**, built with *
 |-----------|--------|---------|
 | About (home page) | `_pages/about.md` | Biography and what I work on |
 | Publications | `_pages/publications.md` | Short overview, links to Google Scholar |
-| CV | `_pages/cv.md` | Education, experience, research, skills |
+| CV | `_pages/cv.md` | Education, experience, skills |
 
 The menu is defined in `_data/navigation.yml`; site-wide settings and the sidebar profile are in `_config.yml`.
 

@@ -38,12 +38,6 @@ Work experience
   * Developed an MVP for Vietnamese document understanding (EasyOCR + CRF for POS tagging and NER).
   * Trained a small-object (QR code) detector and deployed it on Android with TensorFlow Lite / Edge TPU.
 
-Research experience
-======
-* **Research Assistant**, Information Systems Laboratory, UIT – VNU-HCM — Jul 2020 – Aug 2022
-  * Visible light communication, vehicle communication and sensing, and optical camera communication.
-  * Applied deep learning for object detection, image classification and regression; designed experiments and wrote papers.
-
 Open-source contributions
 ======
 * **[SQLFluff](https://github.com/sqlfluff/sqlfluff):** Added parsing for BigQuery's `LIKE ANY`, `LIKE SOME` and `LIKE ALL` ([merged](https://github.com/sqlfluff/sqlfluff/pull/9695), 2026).

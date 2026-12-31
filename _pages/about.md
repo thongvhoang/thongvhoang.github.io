@@ -10,7 +10,7 @@ redirect_from:
 
 Hi, I'm **Hoang-Thong Vo** (Thong Vo). I work on the whole path from raw data to decisions: modeling and testing the data, defining the metrics, and building the dashboards and models that people actually trust and use.
 
-Today that mostly means analytics engineering and BI, and more recently building AI data agents with my team, so business users can ask questions of that data in plain language. Before that I built data systems at production scale, and I started out in a university research lab working on computer vision.
+Today that mostly means analytics engineering and BI, and more recently building AI data agents with my team, so business users can ask questions of that data in plain language. Before that I built data systems at production scale.
 
 What I do
 ======
@@ -33,7 +33,7 @@ Selected work
 
 Background
 ======
-I hold a **B.S. in Data Science** from the University of Information Technology, VNU-HCM. During my studies I was a research assistant at the Information Systems Laboratory, working on optical camera communication and computer vision for vehicles. That work led to four peer-reviewed papers, listed on the [Publications](/publications/) page.
+I hold a **B.S. in Data Science** from the University of Information Technology, VNU-HCM. During my studies I also co-authored four peer-reviewed papers, listed on the [Publications](/publications/) page.
 
 Contributing to
 ======
